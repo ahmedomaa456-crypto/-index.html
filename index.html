@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STYLE HOUSE | متجر الملابس</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo">STYLE<span>HOUSE.</span></a>
+
+  <nav class="navbar" id="navbar">
+    <a href="#home">الرئيسية</a>
+    <a href="#products">المنتجات</a>
+    <a href="#about">من نحن</a>
+    <a href="#contact">تواصل معنا</a>
+  </nav>
+
+  <div class="header-actions">
+    <button id="cartBtn" class="cart-button">
+      🛒 <span id="cartCount">0</span>
+    </button>
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="eyebrow">NEW COLLECTION 2026</span>
+    <h1>أناقتك تبدأ<br>من <span>STYLE HOUSE</span></h1>
+    <p>اكتشف أحدث صيحات الموضة واختار إطلالتك المميزة.</p>
+    <a href="#products" class="main-btn">تسوق الآن</a>
+  </div>
+</section>
+
+<section class="features">
+  <div class="feature">🚚 <h3>شحن سريع</h3><p>توصيل لجميع المحافظات</p></div>
+  <div class="feature">💎 <h3>جودة ممتازة</h3><p>أفضل الخامات والتصميمات</p></div>
+  <div class="feature">💳 <h3>دفع سهل</h3><p>اطلب بسهولة عبر واتساب</p></div>
+  <div class="feature">❤️ <h3>خدمة مميزة</h3><p>نهتم برضا عملائنا</p></div>
+</section>
+
+<section class="products-section" id="products">
+  <div class="section-heading">
+    <span>OUR COLLECTION</span>
+    <h2>اكتشف منتجاتنا</h2>
+    <p>اختار القطعة اللي تناسب ذوقك</p>
+  </div>
+
+  <input type="search" id="searchInput" placeholder="ابحث عن منتج...">
+
+  <div class="categories">
+    <button class="category active" data-category="الكل">الكل</button>
+    <button class="category" data-category="رجالي">رجالي</button>
+    <button class="category" data-category="حريمي">حريمي</button>
+    <button class="category" data-category="أحذية">أحذية</button>
+  </div>
+
+  <div class="products-grid" id="productsGrid"></div>
+</section>
+
+<section class="about" id="about">
+  <div>
+    <span>WHO WE ARE</span>
+    <h2>الموضة مش مجرد لبس، دي شخصية.</h2>
+    <p>في STYLE HOUSE بنقدملك تشكيلة مميزة تجمع بين الأناقة والجودة والأسعار المناسبة.</p>
+    <a href="#products" class="main-btn">اكتشف منتجاتنا</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800" alt="متجر ملابس">
+</section>
+
+<section class="newsletter" id="contact">
+  <h2>خليك دايماً على الموضة</h2>
+  <p>تابع أحدث منتجاتنا وعروضنا.</p>
+  <a href="#" id="contactWhatsApp" class="main-btn">تواصل معنا عبر واتساب</a>
+</section>
+
+<footer>
+  <a href="#" class="logo">STYLE<span>HOUSE.</span></a>
+  <p>© 2026 STYLE HOUSE - جميع الحقوق محفوظة</p>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+    <h2>سلة المشتريات 🛒</h2>
+    <button id="closeCart">✕</button>
+  </div>
+
+  <div id="cartItems" class="cart-items"></div>
+
+  <div class="cart-footer">
+    <h3>الإجمالي: <span id="cartTotal">0</span> جنيه</h3>
+    <button id="checkoutBtn" class="main-btn">إتمام الطلب عبر واتساب</button>
+  </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
